@@ -100,3 +100,7 @@
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![NumPy](https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white)
+![OpenAI SDK](https://img.shields.io/badge/-OpenAI%20SDK-412991)
+![Anthropic SDK](https://img.shields.io/badge/-Anthropic%20SDK-191919?logo=anthropic&logoColor=white)
+![Ollama](https://img.shields.io/badge/-Ollama-000000?logo=ollama&logoColor=white)
+![boto3](https://img.shields.io/badge/-boto3-232F3E?logo=python&logoColor=white)
