@@ -32,7 +32,7 @@
 
 ---
 
-## 💻 Technologies
+## 💻 Technologies | Frameworks | Libraries
 ![C](https://img.shields.io/badge/-C-00599C?logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white)
 ![Assembly](https://img.shields.io/badge/-Assembly-6E4C13?logo=asm&logoColor=white)
@@ -81,8 +81,6 @@
 ![Kustomize](https://img.shields.io/badge/-Kustomize-326CE5?logo=kubernetes&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
 ![OAuth 2.0](https://img.shields.io/badge/-OAuth%202.0-EB5424?logo=oauth&logoColor=white)
-
-## 🧩 Frameworks & Libraries
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/-Pydantic-E92063?logo=pydantic&logoColor=white)
