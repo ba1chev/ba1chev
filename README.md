@@ -29,6 +29,7 @@
 - [`State-Exam-Preparation-FMI`](https://github.com/ba1chev/State-Exam-Preparation-FMI) - Developed topics and solved problems for the state exam at FMI ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white)
 - [`Vela47`](https://github.com/ba1chev/Vela47) - Agent framework with RAG and a planning deep agent running code in a sandbox ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 - [`AgentB47`](https://github.com/ba1chev/AgentB47) — Low-level framework for building dedicated, secure and responsible AI agents with full control ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+- [`RAG-47-Triaxis`](https://github.com/ba1chev/RAG-47-Triaxis)- TODO ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white)
 
 ---
 
