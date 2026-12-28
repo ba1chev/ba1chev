@@ -30,7 +30,7 @@
 - [`Vela47`](https://github.com/ba1chev/Vela47) - Agent framework with RAG and a planning deep agent running code in a sandbox ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 - [`AgentB47`](https://github.com/ba1chev/AgentB47) — Low-level framework for building dedicated, secure and responsible AI agents with full control ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 - [`RAG-47-Triaxis`](https://github.com/ba1chev/RAG-47-Triaxis)- From-scratch C++17 three-axis question classifier (domain, type, dynamism) for adaptive RAG ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white)
-- [`Bezier-Curve-Subdivision`](https://github.com/ba1chev/Bezier-Curve-Subdivision) — Bézier curve subdivision engine with convergence analysis and interactive 2D/3D visualization ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white)
+- [`Bezier-Curve-Subdivision`](https://github.com/ba1chev/Bezier-Curve-Subdivision) — Bézier curve subdivision engine with interactive 2D/3D visualization ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white)
 ---
 
 ## 💻 Technologies | Frameworks | Libraries
